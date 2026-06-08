@@ -1,6 +1,6 @@
-# Task 6 — Create a Strong Password and Evaluate Its Strength
+# Create a Strong Password and Evaluate Its Strength
 
-**Internship:** ShadowFox Cyber Security Internship  
+ 
 **Tool Used:** passwordmeter.com (online) + custom Python analyzer  
 **Objective:** Understand what makes a password strong by testing multiple passwords of varying complexity against both an online strength checker and a custom-built Python script.
 
@@ -9,18 +9,11 @@
 ## Repository Structure
 
 ```
-task6-password-strength/
+password-strength/
 ├── README.md
-├── report.md
+├── Password_Strength_Report.docx
 ├── password_analyzer.py
-└── screenshots/
-    ├── ss1.png   # abc123       — Very Weak
-    ├── ss2.png   # welcome1     — Very Weak
-    ├── ss3.png   # Password1!   — Very Weak
-    ├── ss4.png   # BlueSky@99   — Fair
-    ├── ss5.png   # Tr0ub4dor&3! — Strong
-    ├── ss6.png   # Xk#8mQ!2vNp$7rL — Strong
-    └── ss7.png   # River-Stone-Eagle-Flame — Very Strong
+
 ```
 
 ---
