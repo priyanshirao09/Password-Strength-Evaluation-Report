@@ -1,6 +1,5 @@
 """
 password_analyzer.py
-Task 6 - Cyber Security Internship
 Analyzes password strength based on multiple criteria.
 """
 
